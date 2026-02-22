@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact · Nrusingh Prasad Swain</title>
+    <meta name="description" content="Contact Your Name." />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <strong>Nrusingh Prasad Swain</strong>
+          <span>Java Full-Stack Developer</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section class="hero" aria-label="Contact">
+          <h1>Contact</h1>
+          <p>
+            The simplest way to reach me is email. Social links are placeholders for now.
+          </p>
+          <div class="cta">
+            <a class="button primary" href="mailto:you@example.com">nrusinghprasadswain@gmail.com</a>
+            <button class="button" type="button" data-copy="you@example.com">nrusinghprasadswain@gmail.com</button>
+            <a class="button" href="#">GitHub</a>
+            <a class="button" href="#">LinkedIn</a>
+          </div>
+        </section>
+
+        <section class="section" aria-label="Message">
+          <h2>Send a message (optional)</h2>
+          <div class="card">
+            <p class="small">
+              This form is static (no backend). If you want, I can wire it to a service like
+              Formspree later.
+            </p>
+
+            <form class="form" action="mailto:you@example.com" method="post" enctype="text/plain">
+              <label>
+                <span class="small">Name</span>
+                <input class="input" name="name" placeholder="Nrusingh Prasad Swain" />
+              </label>
+              <label>
+                <span class="small">Email</span>
+                <input class="input" name="email" placeholder="you@domain.com" />
+              </label>
+              <label>
+                <span class="small">Message</span>
+                <textarea class="textarea" name="message" placeholder="What can I help with?"></textarea>
+              </label>
+              <button class="button primary" type="submit">Open email app</button>
+            </form>
+
+            <div class="note small">
+              Tip: replace placeholders in <code>contact.html</code> with your real email and links.
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="small">© <span data-year></span> Your Name</div>
+        <div class="small">Last updated: <span data-year></span></div>
+      </div>
+    </footer>
+  </body>
+</html>
