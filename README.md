@@ -6,7 +6,7 @@ The goal of this project is to demonstrate how AI can simplify repetitive tasks,
 
 ---
 
-## ✨ Features:
+## ✨ Features
 
 - 🧠 AI-driven automation idea generation  
 - ✍️ Natural language input for workflow creation  
